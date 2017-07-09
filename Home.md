@@ -1,0 +1,3 @@
+Welcome to the malu wiki!
+
+MALU is an acronym for Microcroded ALU; It uses a 32Kx8 RAM device in a .300" form factor along with a few AVHCT chips to build an ALU with our own customizable functions. By employing cache ram chips like the CY7C199 and very fast 22v10 as a carry lookahead generator, we have an ALU nearly twice as fast as the original 74S181/74S182 combination. By programming 512 byte tables, we define the transfer function of the device, affording an ALU of up to 64 distinct functions, and a register store providing 127 isolated processes each with 128K of protected execution space and 256 registers.
